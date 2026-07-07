@@ -1,0 +1,14 @@
+d:\Git\MastermindClone\MastermindClone\bin\Debug\net10.0\MastermindClone.exe
+d:\Git\MastermindClone\MastermindClone\bin\Debug\net10.0\MastermindClone.deps.json
+d:\Git\MastermindClone\MastermindClone\bin\Debug\net10.0\MastermindClone.runtimeconfig.json
+d:\Git\MastermindClone\MastermindClone\bin\Debug\net10.0\MastermindClone.dll
+d:\Git\MastermindClone\MastermindClone\bin\Debug\net10.0\MastermindClone.pdb
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\MastermindClone.GeneratedMSBuildEditorConfig.editorconfig
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\MastermindClone.AssemblyInfoInputs.cache
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\MastermindClone.AssemblyInfo.cs
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\MastermindClone.csproj.CoreCompileInputs.cache
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\MastermindClone.dll
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\refint\MastermindClone.dll
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\MastermindClone.pdb
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\MastermindClone.genruntimeconfig.cache
+d:\Git\MastermindClone\MastermindClone\obj\Debug\net10.0\ref\MastermindClone.dll
